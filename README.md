@@ -1,16 +1,19 @@
-# school
+# School Management App
 
-A new Flutter project.
+This is a comprehensive School Management application developed using the **Flutter** framework. It is designed to streamline administrative tasks and improve the educational experience through a digital platform.
 
-## Getting Started
+## Key Features
 
-This project is a starting point for a Flutter application.
+- **Student Management:** Efficiently handle and organize student profiles and data.
+- **Grade Recording:** A digital system for tracking and managing academic performance and student grades.
+- **Modern UI/UX:** A clean, intuitive, and user-friendly interface designed for an optimal user experience.
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack (Technical Specifications)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Language:** Dart (The primary programming language for Flutter)
+- **Framework:** Flutter (Used for building the cross-platform application)
+- **State Management:** Provider (Utilized for efficient data flow and app state control)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+© 2026 All rights reserved. This source code is for review purposes only.
